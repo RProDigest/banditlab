@@ -3,7 +3,10 @@
 #' Selects an arm uniformly at random at every step. Useful as a floor
 #' baseline and for generating uniformly randomised logs.
 #'
-#' @return A `bandit_policy` object.
+#' @return A `bandit_policy` object: an S3 list of class `c("random_policy",
+#'   "bandit_policy")`. It has no settings. It is a specification, not a
+#'   fitted model: [run_experiment()] initialises a fresh learning state for
+#'   every replicate with [policy_state()].
 #'
 #' @examples
 #' env <- bandit_bernoulli(c(a = 0.2, b = 0.5))
@@ -53,7 +56,10 @@ update_state.random_policy <- function(policy, arm, reward, t, ...) {
 #' @param initial_value `NULL` (default) or a single finite number used
 #'   as the value estimate of untried arms.
 #'
-#' @return A `bandit_policy` object.
+#' @return A `bandit_policy` object: an S3 list of class `c("greedy_policy",
+#'   "bandit_policy")` holding `initial_value` as supplied. It is a
+#'   specification, not a fitted model: [run_experiment()] initialises a
+#'   fresh learning state for every replicate with [policy_state()].
 #'
 #' @examples
 #' env <- bandit_bernoulli(c(a = 0.2, b = 0.5))
@@ -91,7 +97,11 @@ policy_greedy <- function(initial_value = NULL) {
 #' @param schedule Optional function of the time step `t` returning the
 #'   exploration probability at that step, for decaying schedules.
 #'
-#' @return A `bandit_policy` object.
+#' @return A `bandit_policy` object: an S3 list of class
+#'   `c("epsilon_greedy_policy", "bandit_policy")` holding `epsilon`,
+#'   `initial_value` and `schedule` as supplied. It is a specification, not
+#'   a fitted model: [run_experiment()] initialises a fresh learning state
+#'   for every replicate with [policy_state()].
 #'
 #' @examples
 #' env <- bandit_bernoulli(c(a = 0.2, b = 0.5))

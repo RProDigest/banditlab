@@ -21,7 +21,10 @@
 #'   }
 #' @param ... Unused.
 #'
-#' @return A ggplot object.
+#' @return A ggplot object (class `ggplot`) showing the chosen `metric` for
+#'   each policy. Print it to draw the plot, or add further ggplot2 layers,
+#'   scales or themes with `+`. The values behind the plot are available
+#'   from `as_tibble(object)`.
 #'
 #' @section Accessibility:
 #' Colour is never the only channel that carries policy identity: line

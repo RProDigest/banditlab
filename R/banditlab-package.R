@@ -39,6 +39,13 @@ utils::globalVariables(c(
 #' ggplot2 so that `banditlab` results can be converted and plotted without
 #' attaching those packages explicitly.
 #'
+#' @return `as_tibble()` returns a tibble (class `tbl_df`); for a
+#'   `bandit_result`, see [as_tibble.bandit_result()] for its contents.
+#'   `autoplot()` returns a ggplot object; for a `bandit_result`, see
+#'   [autoplot.bandit_result()]. Otherwise both behave exactly as documented
+#'   in their original packages, [tibble::as_tibble()] and
+#'   [ggplot2::autoplot()].
+#'
 #' @name reexports
 #' @keywords internal
 #' @aliases as_tibble autoplot

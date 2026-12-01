@@ -14,7 +14,12 @@ sample_reward(environment, arm, ...)
 \item{...}{Reserved for future methods.}
 }
 \value{
-A single finite numeric reward.
+A single finite numeric value: the reward observed for one pull of
+\code{arm}. It is 0 or 1 for a
+\code{\link[=bandit_bernoulli]{bandit_bernoulli()}} environment, a real
+number for a \code{\link[=bandit_gaussian]{bandit_gaussian()}} environment,
+and the value returned by the sampler for a
+\code{\link[=bandit_custom]{bandit_custom()}} environment.
 }
 \description{
 The generic used by the experiment engine to generate rewards. It is

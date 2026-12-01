@@ -10,7 +10,10 @@
 #' @param explore_steps Number of exploration pulls per arm, a positive
 #'   whole number.
 #'
-#' @return A `bandit_policy` object.
+#' @return A `bandit_policy` object: an S3 list of class `c("etc_policy",
+#'   "bandit_policy")` holding `explore_steps`. It is a specification, not a
+#'   fitted model: [run_experiment()] initialises a fresh learning state for
+#'   every replicate with [policy_state()].
 #'
 #' @examples
 #' env <- bandit_bernoulli(c(a = 0.2, b = 0.5))
@@ -78,7 +81,10 @@ update_state.etc_policy <- function(policy, arm, reward, t, ...) {
 #' a stationary environment; the implementation accepts any numeric
 #' rewards but the theoretical guarantee does not transfer automatically.
 #'
-#' @return A `bandit_policy` object.
+#' @return A `bandit_policy` object: an S3 list of class `c("ucb1_policy",
+#'   "bandit_policy")`. It has no settings. It is a specification, not a
+#'   fitted model: [run_experiment()] initialises a fresh learning state for
+#'   every replicate with [policy_state()].
 #'
 #' @references
 #' Auer, P., Cesa-Bianchi, N., Fischer, P. (2002). Finite-time analysis
@@ -149,7 +155,11 @@ update_state.ucb1_policy <- function(policy, arm, reward, t, ...) {
 #' @param alpha,beta Positive prior shape parameters, recycled across
 #'   arms. The default `Beta(1, 1)` prior is uniform.
 #'
-#' @return A `bandit_policy` object.
+#' @return A `bandit_policy` object: an S3 list of class
+#'   `c("thompson_policy", "bandit_policy")` holding `prior_alpha` and
+#'   `prior_beta`, the parameters of the Beta prior placed on each arm. It
+#'   is a specification, not a fitted model: [run_experiment()] initialises
+#'   a fresh learning state for every replicate with [policy_state()].
 #'
 #' @references
 #' Thompson, W. R. (1933). On the likelihood that one unknown probability

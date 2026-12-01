@@ -17,7 +17,12 @@ of each arm first; a number is used as the estimate of untried arms.}
 exploration probability at that step, for decaying schedules.}
 }
 \value{
-A \code{bandit_policy} object.
+A \code{bandit_policy} object: an S3 list of class
+\code{c("epsilon_greedy_policy", "bandit_policy")} holding \code{epsilon},
+\code{initial_value} and \code{schedule} as supplied. It is a specification,
+not a fitted model: \code{\link[=run_experiment]{run_experiment()}}
+initialises a fresh learning state for every replicate with
+\code{\link[=policy_state]{policy_state()}}.
 }
 \description{
 With probability \code{epsilon} selects an arm uniformly at random,

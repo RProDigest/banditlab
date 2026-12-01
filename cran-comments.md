@@ -1,6 +1,16 @@
-## Submission
+## Resubmission
 
-This is a new submission.
+This is a resubmission. In this version I have:
+
+* Added a `\value` section to `reexports.Rd`, describing what the
+  re-exported `as_tibble()` and `autoplot()` return.
+* Expanded the `\value` sections of all other exported functions to state
+  the class of the returned object, its structure (the elements of each
+  S3 list or the columns of each tibble) and what the output means.
+
+The only Rd files without a `\value` section are `banditlab-package.Rd`
+(the package overview) and `regret_definitions.Rd` (a concept page
+defining the regret metrics); neither documents a function.
 
 ## R CMD check results
 

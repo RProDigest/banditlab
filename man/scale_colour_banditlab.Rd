@@ -16,7 +16,8 @@ scale_color_banditlab(...)
 \item{...}{Passed to \code{\link[ggplot2:discrete_scale]{ggplot2::discrete_scale()}}.}
 }
 \value{
-A ggplot2 discrete scale.
+A ggplot2 discrete scale object (class \code{ScaleDiscrete}) that maps
+policies to the banditlab palette, added to a plot with \code{+}.
 }
 \description{
 The fixed-order, accessibility-checked 7-hue palette used by

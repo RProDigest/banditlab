@@ -62,7 +62,9 @@ okabe_ito_ordered <- c(
 #' @param base_size Base font size in points, as in
 #'   [ggplot2::theme_minimal()].
 #'
-#' @return A ggplot2 theme object.
+#' @return A ggplot2 theme object (class `theme`), added to a plot with `+`.
+#'   It changes only non-data elements (text, grid lines and margins) and
+#'   draws nothing by itself.
 #'
 #' @examples
 #' env <- bandit_bernoulli(c(a = 0.2, b = 0.5))
@@ -107,7 +109,8 @@ theme_banditlab <- function(base_size = 12) {
 #'
 #' @param ... Passed to [ggplot2::discrete_scale()].
 #'
-#' @return A ggplot2 discrete scale.
+#' @return A ggplot2 discrete scale object (class `ScaleDiscrete`) that maps
+#'   policies to the banditlab palette, added to a plot with `+`.
 #'
 #' @details
 #' Derived from Okabe and Ito's colour-blind-safe categorical palette,

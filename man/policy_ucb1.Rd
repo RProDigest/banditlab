@@ -7,7 +7,11 @@
 policy_ucb1()
 }
 \value{
-A \code{bandit_policy} object.
+A \code{bandit_policy} object: an S3 list of class \code{c("ucb1_policy",
+"bandit_policy")}. It has no settings. It is a specification, not a fitted
+model: \code{\link[=run_experiment]{run_experiment()}} initialises a fresh
+learning state for every replicate with
+\code{\link[=policy_state]{policy_state()}}.
 }
 \description{
 The upper confidence bound policy of Auer, Cesa-Bianchi and Fischer

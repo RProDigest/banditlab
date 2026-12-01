@@ -7,7 +7,11 @@
 policy_random()
 }
 \value{
-A \code{bandit_policy} object.
+A \code{bandit_policy} object: an S3 list of class \code{c("random_policy",
+"bandit_policy")}. It has no settings. It is a specification, not a fitted
+model: \code{\link[=run_experiment]{run_experiment()}} initialises a fresh
+learning state for every replicate with
+\code{\link[=policy_state]{policy_state()}}.
 }
 \description{
 Selects an arm uniformly at random at every step. Useful as a floor
