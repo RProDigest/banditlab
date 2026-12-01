@@ -55,7 +55,10 @@ autoplot(
 
 ## Value
 
-A ggplot object.
+A ggplot object (class `ggplot`) showing the chosen `metric` for each
+policy. Print it to draw the plot, or add further ggplot2 layers, scales
+or themes with `+`. The values behind the plot are available from
+`as_tibble(object)`.
 
 ## Accessibility
 

@@ -15,7 +15,12 @@ policy_ucb1()
 
 ## Value
 
-A `bandit_policy` object.
+A `bandit_policy` object: an S3 list of class
+`c("ucb1_policy", "bandit_policy")`. It has no settings. It is a
+specification, not a fitted model:
+[`run_experiment()`](https://rprodigest.github.io/banditlab/reference/run_experiment.md)
+initialises a fresh learning state for every replicate with
+[`policy_state()`](https://rprodigest.github.io/banditlab/reference/policy_interface.md).
 
 ## Details
 

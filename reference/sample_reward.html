@@ -66,7 +66,12 @@ methods; most users never call it directly.</p>
 </dl></div>
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
-    <p>A single finite numeric reward.</p>
+    <p>A single finite numeric value: the reward observed for one pull of
+<code>arm</code>. It is 0 or 1 for a
+<code><a href="bandit_bernoulli.html">bandit_bernoulli()</a></code> environment, a real
+number for a <code><a href="bandit_gaussian.html">bandit_gaussian()</a></code> environment,
+and the value returned by the sampler for a
+<code><a href="bandit_custom.html">bandit_custom()</a></code> environment.</p>
     </div>
 
     <div class="section level2">

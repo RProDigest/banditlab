@@ -34,7 +34,13 @@ policy_epsilon_greedy(epsilon = 0.1, initial_value = NULL, schedule = NULL)
 
 ## Value
 
-A `bandit_policy` object.
+A `bandit_policy` object: an S3 list of class
+`c("epsilon_greedy_policy", "bandit_policy")` holding `epsilon`,
+`initial_value` and `schedule` as supplied. It is a specification, not a
+fitted model:
+[`run_experiment()`](https://rprodigest.github.io/banditlab/reference/run_experiment.md)
+initialises a fresh learning state for every replicate with
+[`policy_state()`](https://rprodigest.github.io/banditlab/reference/policy_interface.md).
 
 ## See also
 

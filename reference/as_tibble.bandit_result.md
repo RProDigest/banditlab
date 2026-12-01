@@ -27,7 +27,13 @@ as_tibble(x, what = c("summary", "checkpoints", "trajectories"), ...)
 
 ## Value
 
-A tibble.
+A tibble (class `tbl_df`) containing the component selected by `what`.
+`"summary"` has one row per policy and replicate with the total reward,
+final cumulative pseudo-regret and share of optimal actions;
+`"checkpoints"` has the same cumulative metrics at each requested step;
+`"trajectories"` has one row per decision. The columns are described in
+[`run_experiment()`](https://rprodigest.github.io/banditlab/reference/run_experiment.md).
+An error is raised if the requested component was not recorded.
 
 ## Examples
 

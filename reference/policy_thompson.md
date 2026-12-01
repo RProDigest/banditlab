@@ -21,7 +21,13 @@ policy_thompson(alpha = 1, beta = 1)
 
 ## Value
 
-A `bandit_policy` object.
+A `bandit_policy` object: an S3 list of class
+`c("thompson_policy", "bandit_policy")` holding `prior_alpha` and
+`prior_beta`, the parameters of the Beta prior placed on each arm. It is
+a specification, not a fitted model:
+[`run_experiment()`](https://rprodigest.github.io/banditlab/reference/run_experiment.md)
+initialises a fresh learning state for every replicate with
+[`policy_state()`](https://rprodigest.github.io/banditlab/reference/policy_interface.md).
 
 ## Details
 

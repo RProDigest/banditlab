@@ -18,7 +18,12 @@ policy_etc(explore_steps)
 
 ## Value
 
-A `bandit_policy` object.
+A `bandit_policy` object: an S3 list of class
+`c("etc_policy", "bandit_policy")` holding `explore_steps`. It is a
+specification, not a fitted model:
+[`run_experiment()`](https://rprodigest.github.io/banditlab/reference/run_experiment.md)
+initialises a fresh learning state for every replicate with
+[`policy_state()`](https://rprodigest.github.io/banditlab/reference/policy_interface.md).
 
 ## Details
 

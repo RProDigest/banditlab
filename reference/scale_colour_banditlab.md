@@ -25,7 +25,8 @@ scale_color_banditlab(...)
 
 ## Value
 
-A ggplot2 discrete scale.
+A ggplot2 discrete scale object (class `ScaleDiscrete`) that maps
+policies to the banditlab palette, added to a plot with `+`.
 
 ## Details
 

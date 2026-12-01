@@ -23,7 +23,9 @@ theme_banditlab(base_size = 12)
 
 ## Value
 
-A ggplot2 theme object.
+A ggplot2 theme object (class `theme`), added to a plot with `+`. It
+changes only non-data elements (text, grid lines and margins) and draws
+nothing by itself.
 
 ## Details
 

@@ -47,7 +47,11 @@ baseline and for generating uniformly randomised logs.</p>
 
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
-    <p>A <code>bandit_policy</code> object.</p>
+    <p>A <code>bandit_policy</code> object: an S3 list of class <code>c("random_policy",
+"bandit_policy")</code>. It has no settings. It is a specification, not a fitted
+model: <code><a href="run_experiment.html">run_experiment()</a></code> initialises a fresh
+learning state for every replicate with
+<code><a href="policy_interface.html">policy_state()</a></code>.</p>
     </div>
     <div class="section level2">
     <h2 id="see-also">See also<a class="anchor" aria-label="anchor" href="#see-also"></a></h2>
