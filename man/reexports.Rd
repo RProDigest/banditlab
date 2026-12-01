@@ -5,6 +5,17 @@
 \alias{as_tibble}
 \alias{autoplot}
 \title{Re-exported generics}
+\value{
+\code{as_tibble()} returns a tibble (class \code{tbl_df}); for a
+\code{bandit_result}, see
+\code{\link[=as_tibble.bandit_result]{as_tibble.bandit_result()}} for its
+contents. \code{autoplot()} returns a ggplot object; for a
+\code{bandit_result}, see
+\code{\link[=autoplot.bandit_result]{autoplot.bandit_result()}}. Otherwise
+both behave exactly as documented in their original packages,
+\code{\link[tibble:as_tibble]{tibble::as_tibble()}} and
+\code{\link[ggplot2:autoplot]{ggplot2::autoplot()}}.
+}
 \description{
 \code{as_tibble()} is re-exported from the tibble package and \code{autoplot()} from
 ggplot2 so that \code{banditlab} results can be converted and plotted without

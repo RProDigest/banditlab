@@ -15,7 +15,13 @@
 \item{...}{Unused.}
 }
 \value{
-A tibble.
+A tibble (class \code{tbl_df}) containing the component selected by
+\code{what}. \code{"summary"} has one row per policy and replicate with the
+total reward, final cumulative pseudo-regret and share of optimal actions;
+\code{"checkpoints"} has the same cumulative metrics at each requested step;
+\code{"trajectories"} has one row per decision. The columns are described in
+\code{\link[=run_experiment]{run_experiment()}}. An error is raised if the
+requested component was not recorded.
 }
 \description{
 Convert experiment results to a tibble

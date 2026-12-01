@@ -11,7 +11,9 @@ theme_banditlab(base_size = 12)
 \code{\link[ggplot2:theme_minimal]{ggplot2::theme_minimal()}}.}
 }
 \value{
-A ggplot2 theme object.
+A ggplot2 theme object (class \code{theme}), added to a plot with \code{+}.
+It changes only non-data elements (text, grid lines and margins) and draws
+nothing by itself.
 }
 \description{
 The default theme applied by \code{\link[=autoplot.bandit_result]{autoplot.bandit_result()}}. Built on

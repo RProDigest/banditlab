@@ -111,7 +111,13 @@ summary.bandit_result <- function(object, ...) {
 #'   (default), the `"checkpoints"` table, or the full `"trajectories"`.
 #' @param ... Unused.
 #'
-#' @return A tibble.
+#' @return A tibble (class `tbl_df`) containing the component selected by
+#'   `what`. `"summary"` has one row per policy and replicate with the total
+#'   reward, final cumulative pseudo-regret and share of optimal actions;
+#'   `"checkpoints"` has the same cumulative metrics at each requested step;
+#'   `"trajectories"` has one row per decision. The columns are described in
+#'   [run_experiment()]. An error is raised if the requested component was
+#'   not recorded.
 #'
 #' @examples
 #' env <- bandit_bernoulli(c(a = 0.2, b = 0.5))

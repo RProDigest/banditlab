@@ -11,7 +11,12 @@ policy_thompson(alpha = 1, beta = 1)
 arms. The default \code{Beta(1, 1)} prior is uniform.}
 }
 \value{
-A \code{bandit_policy} object.
+A \code{bandit_policy} object: an S3 list of class
+\code{c("thompson_policy", "bandit_policy")} holding \code{prior_alpha} and
+\code{prior_beta}, the parameters of the Beta prior placed on each arm. It
+is a specification, not a fitted model:
+\code{\link[=run_experiment]{run_experiment()}} initialises a fresh learning
+state for every replicate with \code{\link[=policy_state]{policy_state()}}.
 }
 \description{
 Maintains an independent Beta posterior for each arm's success

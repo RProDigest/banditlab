@@ -30,7 +30,10 @@ Requires trajectories.}
 \item{...}{Unused.}
 }
 \value{
-A ggplot object.
+A ggplot object (class \code{ggplot}) showing the chosen \code{metric} for
+each policy. Print it to draw the plot, or add further ggplot2 layers,
+scales or themes with \code{+}. The values behind the plot are available
+from \code{as_tibble(object)}.
 }
 \description{
 Standard diagnostic plots for a \code{bandit_result}. Every plot uses
