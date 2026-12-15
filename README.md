@@ -2,7 +2,7 @@
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/RProDigest/banditlab/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/RProDigest/banditlab/actions/workflows/R-CMD-check.yaml)
-[![CRAN status](https://www.r-pkg.org/badges/version/banditlab)](https://CRAN.R-project.org/package=banditlab)
+[![R package](https://img.shields.io/badge/R%20package-v0.1.0-276DC3?logo=r&logoColor=white)](https://github.com/RProDigest/banditlab/blob/main/NEWS.md)
 [![pkgdown](https://img.shields.io/badge/docs-pkgdown-blue)](https://rprodigest.github.io/banditlab/)
 <!-- badges: end -->
 
